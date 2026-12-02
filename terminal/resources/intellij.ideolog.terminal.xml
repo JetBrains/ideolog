@@ -1,4 +1,4 @@
-<idea-plugin package="com.intellij.ideolog.terminal">
+<idea-plugin>
   <dependencies>
     <!-- region Generated dependencies - run `Generate Product Layouts` to regenerate -->
     <plugin id="org.jetbrains.plugins.terminal"/>
